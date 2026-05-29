@@ -1,0 +1,26 @@
+# Raw data — too large for GitHub
+data/raw/OnlineRetail.csv
+
+# Compiled Python files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Power BI binary (use Git LFS if needed)
+dashboards/*.pbix
