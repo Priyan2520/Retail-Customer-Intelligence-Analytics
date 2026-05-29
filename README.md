@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Retail Customer Intelligence & Sales Analytics Platform
 
 > **End-to-End Business Intelligence Solution** using Python · SQL · Machine Learning · Power BI
@@ -293,3 +294,6 @@ Churn Rate       = DIVIDE(
 
 *Dataset: UCI Online Retail — [Kaggle](https://www.kaggle.com/datasets/vijayuv/onlineretail)*
 *Internship: Syntecxhub · Data Analytics Intern · 23 May 2026 – 30 May 2026*
+=======
+# Retail-Customer-Intelligence-Analytics
+>>>>>>> 12f051b2116f14324483f06226e226611b805c59
